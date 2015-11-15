@@ -1,6 +1,8 @@
 ## Things that need to be done
-* Implement saving/loading of voxel models in our custom file format
 * Implement an animation to have newly placed voxels pop in
 * Implement exporting of voxel models in the .obj format (or any other standard 3D model format)
 * Implement networking
 * Add juice
+
+## Things that would be nice to have
+* Implement saving/loading of voxel models in our custom file format
