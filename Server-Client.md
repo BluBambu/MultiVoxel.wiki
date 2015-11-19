@@ -1,0 +1,6 @@
+- Standalone Server
+  - Has its own internal representation of the model
+  - When a client connects, the server sends the client its internal representation of the model
+  - When the server receives a command, it changes its own internal model and then relays the command to all clients (except the sender)
+  - Each command is mapped to a unique enum. When command is sent, the packets start with the enum.
+- Clients are allowed to drop in and out whenever they want
