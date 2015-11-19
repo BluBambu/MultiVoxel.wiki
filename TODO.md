@@ -2,6 +2,7 @@
 * Implement an animation to have newly placed voxels pop in
 * Implement exporting of voxel models in the .obj format (or any other standard 3D model format)
 * Implement networking
+* Implement local (network?) wireframe box
 * Add juice
 
 ## Things that would be nice to have
