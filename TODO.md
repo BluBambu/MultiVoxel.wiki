@@ -4,6 +4,7 @@
 * Implement local (network?) wireframe box
 * Networking
   * kvu787: Handle clients that drop
+  * kvu787: Log exceptions thrown by the server and client threads
 * Add juice
 
 ## Things that would be nice to have
