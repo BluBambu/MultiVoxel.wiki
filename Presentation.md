@@ -1,3 +1,5 @@
+This is a rough outline of what we could present. Each topic is prefixed by who should present it.
+
 # Features
 
 - W: Core gameplay
