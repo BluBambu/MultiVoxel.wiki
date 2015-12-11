@@ -4,7 +4,6 @@ This is a rough outline of what we could present. Each topic is prefixed by who 
 
 - W: Core gameplay
 - K: Cooperative editing
-- G: Wireframing
 - K: Drop in/out client connections
 - G: Model saving
 - W: Animations
